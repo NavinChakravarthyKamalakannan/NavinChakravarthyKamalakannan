@@ -55,10 +55,10 @@ Always interested in connecting with embedded engineers, hardware developers, sy
 ## 📊 **GitHub Stats**
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NavinChakravarthyKamalakannan&show_icons=true&cache_seconds=3600&theme=github_dark&hide=prs,issues,contribs" alt="GitHub Stats" width="49%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=NavinChakravarthyKamalakannan&show_icons=true&theme=github_dark&hide=prs,issues,contribs" alt="GitHub Stats" width="49%"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NavinChakravarthyKamalakannan&layout=compact&theme=github_dark" alt="Top Languages" width="49%"/>
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-  <img src="https://streak-stats.demolab.com?user=NavinChakravarthyKamalakannan&theme=github-dark&cache_seconds=300" alt="GitHub Streak" width="50%"/>
+  <img src="https://streak-stats.demolab.com/?user=NavinChakravarthyKamalakannan&theme=github-dark&v=20261215" alt="GitHub Streak" width="50%"/>
 </a>
 </div>
 
